@@ -1,2 +1,1 @@
-Welcome to the rideshare-user-service wiki!
-This is the place to find technical information concerning the RideShare back-end application.
+All the technical information, including concerning the back-end, is stored in the following location: https://github.com/revaturelabs/rideshare-frontend. 
