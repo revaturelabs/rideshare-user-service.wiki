@@ -1,1 +1,1 @@
-All the technical information, including concerning the back-end, is stored in the following location: https://github.com/revaturelabs/rideshare-frontend. 
+All the technical information, including the information concerning the back-end, is stored in the following location: https://github.com/revaturelabs/rideshare-frontend. 
